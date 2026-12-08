@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
 	<head>
-		<title>Schedule-inator v1.6</title>
+		<title>The Cooler Title</title>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0">
 		<link rel="icon" type="image/x-icon" href="icon.ico"></link>
-		<link href="kah_len_dahr.css" rel="stylesheet" type="text/css">
+		<link href="MOBILE__kah_len_dahr.css" rel="stylesheet" type="text/css">
 		<script type="text/javascript" src="dates_v1.6.js"></script>
 	</head>
 	<body>
@@ -18,21 +18,25 @@
 				<button onclick="next()">&#10095;</button>
 			</div>
 			
-			<table style="width:100%">
-				<tbody>
-					<tr class="daysOWeek">
-						<th>Sunday</th>
-						<th>Monday</th>
-						<th>Tuesday</th>
-						<th>Wednesday</th>
-						<th>Thursday</th>
-						<th>Friday</th>
-						<th>Saturday</th>
-					</tr>
-				</tbody>
-				
-				<tbody id="calendarBody"></tbody>
-			</table>
+			<div class="calWrap">
+				<div class="calendar">
+					<table>
+						<tbody>
+							<tr class="daysOWeek">
+								<th>Sunday</th>
+								<th>Monday</th>
+								<th>Tuesday</th>
+								<th>Wednesday</th>
+								<th>Thursday</th>
+								<th>Friday</th>
+								<th>Saturnday</th>
+							</tr>
+						</tbody>
+						
+						<tbody id="calendarBody"></tbody>
+					</table>
+				</div>
+			</div>
 		</main>
 		
 		<div class="overlay">
